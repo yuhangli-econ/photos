@@ -1,2 +1,2 @@
 # photos
-some photos taken by camera
+personal gallery of photos taken (mostly in japan)
